@@ -1,0 +1,21 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Editors & swap files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local environment & secrets
+.env
+.env.*
+*.local
+
+# Logs, caches & temporary files
+*.log
+tmp/
+node_modules/
+.pnpm-store/
